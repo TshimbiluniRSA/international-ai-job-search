@@ -1,10 +1,10 @@
 {
   "workflow": "Scheduled job search",
-  "run_id": 47274904241,
-  "run_number": 172,
-  "artifact_name": "international-job-search-172",
-  "run_url": "https://github.com/TshimbiluniRSA/international-ai-job-search/actions/runs/47274904241",
-  "head_sha": "ff49f649db5e648d2e42ddca6901866e0b13513e",
+  "run_id": 47865097872,
+  "run_number": 175,
+  "artifact_name": "international-job-search-175",
+  "run_url": "https://github.com/TshimbiluniRSA/international-ai-job-search/actions/runs/47865097872",
+  "head_sha": "881b29a8c93cb01c42856426731e4f42df591f03",
   "conclusion": "success",
-  "completed_at": "2026-12-04T05:35:13Z"
+  "completed_at": "2026-12-07T16:20:17Z"
 }
